@@ -1,0 +1,62 @@
+.checkout-page {
+  max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px;
+}
+.checkout-layout {
+  display: grid; grid-template-columns: 1fr 360px; gap: 24px; align-items: start;
+}
+.form-section {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px; margin-bottom: 16px;
+}
+.form-section h3 { font-family: 'DM Sans', sans-serif; font-size: 16px; font-weight: 600; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-group { display: flex; flex-direction: column; margin-bottom: 14px; }
+.form-group:last-child { margin-bottom: 0; }
+
+.payment-mock {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px; background: var(--bg3); border-radius: 8px;
+  border: 1px solid rgba(232,184,109,0.3);
+}
+.payment-icon { font-size: 24px; }
+.payment-check {
+  margin-left: auto; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--accent); color: #1a1510;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700;
+}
+
+.form-error {
+  color: var(--danger); font-size: 13px;
+  background: rgba(224,82,82,0.1); border: 1px solid rgba(224,82,82,0.3);
+  border-radius: 6px; padding: 10px 14px; margin-bottom: 14px;
+}
+
+/* Review */
+.checkout-review {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px;
+  position: sticky; top: 80px;
+}
+.checkout-review h3 { font-family: 'DM Sans', sans-serif; font-size: 16px; font-weight: 600; }
+.review-item {
+  display: flex; align-items: center; gap: 12px; padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.review-item:last-of-type { border-bottom: none; }
+.review-item img { width: 48px; height: 48px; border-radius: 6px; object-fit: cover; }
+.review-info { flex: 1; }
+.review-name { font-size: 13px; font-weight: 500; margin-bottom: 2px; }
+.review-qty { font-size: 12px; color: var(--text2); }
+.review-price { font-weight: 600; color: var(--accent); font-size: 14px; white-space: nowrap; }
+.review-total {
+  display: flex; justify-content: space-between;
+  font-size: 17px; font-weight: 700; padding-top: 4px;
+}
+.review-total span:last-child { color: var(--accent); font-family: 'Playfair Display', serif; }
+
+@media (max-width: 768px) {
+  .checkout-layout { grid-template-columns: 1fr; }
+  .checkout-review { position: static; }
+  .form-row { grid-template-columns: 1fr; }
+}
